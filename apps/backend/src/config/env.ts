@@ -6,7 +6,7 @@ dotenv.config();
 const envSchema = z.object({
   PORT: z.string().default("3000"),
   NODE_ENV: z.string().default("development"),
-  GEMINI_API_KEY: z.string().min(1, "GEMINI_API_KEY_PLACEHOLDER"),
+  GEMINI_API_KEY: z.string().min(1, "GEMINI_API_KEY is required"),
 });
 
 export const env = envSchema.parse(process.env);
